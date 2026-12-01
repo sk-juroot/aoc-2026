@@ -1,0 +1,5 @@
+/.common/session
+/.idea/
+
+# AoC vstupy sa nemajú zverejňovať
+input.txt
